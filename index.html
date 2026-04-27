@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Codex Tetris</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="shell" aria-label="테트리스 게임">
+      <section class="stage" aria-label="게임 보드">
+        <div class="board-wrap">
+          <canvas id="board" width="300" height="600" aria-label="테트리스 보드"></canvas>
+          <div id="overlay" class="overlay">
+            <strong>테트리스</strong>
+            <span>시작하려면 Space</span>
+          </div>
+        </div>
+      </section>
+
+      <aside class="panel" aria-label="게임 정보">
+        <header>
+          <p class="kicker">Web Arcade</p>
+          <h1>테트리스</h1>
+        </header>
+
+        <div class="stats" aria-label="현재 점수">
+          <div>
+            <span>점수</span>
+            <strong id="score">0</strong>
+          </div>
+          <div>
+            <span>레벨</span>
+            <strong id="level">1</strong>
+          </div>
+          <div>
+            <span>라인</span>
+            <strong id="lines">0</strong>
+          </div>
+        </div>
+
+        <section class="next-block" aria-label="다음 블록">
+          <div class="section-title">다음</div>
+          <canvas id="next" width="120" height="120" aria-label="다음 테트리스 블록"></canvas>
+        </section>
+
+        <div class="actions">
+          <button id="start" type="button">시작</button>
+          <button id="pause" type="button">일시정지</button>
+        </div>
+
+        <dl class="keys" aria-label="조작키">
+          <div><dt>이동</dt><dd>← →</dd></div>
+          <div><dt>회전</dt><dd>↑ / X</dd></div>
+          <div><dt>소프트 드롭</dt><dd>↓</dd></div>
+          <div><dt>하드 드롭</dt><dd>Space</dd></div>
+          <div><dt>일시정지</dt><dd>P</dd></div>
+        </dl>
+      </aside>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
